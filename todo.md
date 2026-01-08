@@ -4,3 +4,4 @@
 # 2026-01-04: Fix seed for reproducibility
 # 2026-01-05: Cache tokenised dataset to disk
 # 2026-01-07: Simplify config loading
+# 2026-01-08: Handle empty batch edge case
