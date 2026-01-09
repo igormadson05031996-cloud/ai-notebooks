@@ -2,3 +2,4 @@
 # 2026-01-01: Fix seed for reproducibility
 # 2026-01-07: Add type hints to core functions
 # 2026-01-08: Fix edge case in data preprocessing
+# 2026-01-09: Update README with usage examples
