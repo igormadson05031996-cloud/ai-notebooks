@@ -6,3 +6,4 @@
 # 2026-01-07: Simplify config loading
 # 2026-01-08: Handle empty batch edge case
 # 2026-01-14: Document model architecture
+# 2026-01-14: Log validation metrics per epoch
