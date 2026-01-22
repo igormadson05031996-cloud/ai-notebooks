@@ -5,3 +5,4 @@
 # 2026-01-11: Add learning rate scheduler
 # 2026-01-12: Bump numpy to latest stable
 # 2026-01-20: Add progress bar to training loop
+# 2026-01-22: Simplify config loading
