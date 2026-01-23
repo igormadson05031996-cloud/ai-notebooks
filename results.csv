@@ -8,3 +8,4 @@
 # 2026-01-17: Clean up unused imports
 # 2026-01-20: Update dependencies
 # 2026-01-22: Switch to AdamW optimiser
+# 2026-01-23: Add progress bar to training loop
