@@ -3,3 +3,4 @@
 # 2026-01-09: Handle empty batch edge case
 # 2026-01-11: Add baseline evaluation script
 # 2026-01-23: Refactor training loop for clarity
+# 2026-01-25: Update dependencies
