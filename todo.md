@@ -7,3 +7,4 @@
 # 2026-01-08: Handle empty batch edge case
 # 2026-01-14: Document model architecture
 # 2026-01-14: Log validation metrics per epoch
+# 2026-01-27: Fix seed for reproducibility
