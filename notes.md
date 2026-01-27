@@ -6,3 +6,4 @@
 # 2026-01-25: Update dependencies
 # 2026-01-25: Handle empty batch edge case
 # 2026-01-27: Tune hyperparameters for better accuracy
+# 2026-01-27: Add early stopping to trainer
