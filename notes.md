@@ -5,3 +5,4 @@
 # 2026-01-23: Refactor training loop for clarity
 # 2026-01-25: Update dependencies
 # 2026-01-25: Handle empty batch edge case
+# 2026-01-27: Tune hyperparameters for better accuracy
