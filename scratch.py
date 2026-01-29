@@ -3,3 +3,4 @@
 # 2026-01-04: Update dependencies
 # 2026-01-20: Extract config into dataclass
 # 2026-01-29: Vectorise inner loop for speed
+# 2026-01-29: Log validation metrics per epoch
