@@ -8,3 +8,4 @@
 # 2026-01-14: Document model architecture
 # 2026-01-14: Log validation metrics per epoch
 # 2026-01-27: Fix seed for reproducibility
+# 2026-01-30: Reduce memory usage in forward pass
