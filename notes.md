@@ -7,3 +7,4 @@
 # 2026-01-25: Handle empty batch edge case
 # 2026-01-27: Tune hyperparameters for better accuracy
 # 2026-01-27: Add early stopping to trainer
+# 2026-01-31: Simplify config loading
