@@ -4,3 +4,4 @@
 # 2026-01-20: Extract config into dataclass
 # 2026-01-29: Vectorise inner loop for speed
 # 2026-01-29: Log validation metrics per epoch
+# 2026-02-02: Simplify config loading
