@@ -8,3 +8,4 @@
 # 2026-01-27: Tune hyperparameters for better accuracy
 # 2026-01-27: Add early stopping to trainer
 # 2026-01-31: Simplify config loading
+# 2026-02-03: Extract config into dataclass
