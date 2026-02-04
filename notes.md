@@ -9,3 +9,4 @@
 # 2026-01-27: Add early stopping to trainer
 # 2026-01-31: Simplify config loading
 # 2026-02-03: Extract config into dataclass
+# 2026-02-04: Add progress bar to training loop
