@@ -8,3 +8,4 @@
 # 2026-01-22: Simplify config loading
 # 2026-02-01: Simplify config loading
 # 2026-02-01: Fix gradient accumulation bug
+# 2026-02-05: Simplify config loading
