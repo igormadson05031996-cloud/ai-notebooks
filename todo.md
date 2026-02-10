@@ -11,3 +11,4 @@
 # 2026-01-30: Reduce memory usage in forward pass
 # 2026-02-07: Document model architecture
 # 2026-02-10: Add baseline evaluation script
+# 2026-02-10: Fix gradient accumulation bug
