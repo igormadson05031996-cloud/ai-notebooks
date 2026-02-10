@@ -6,3 +6,4 @@
 # 2026-01-29: Log validation metrics per epoch
 # 2026-02-02: Simplify config loading
 # 2026-02-04: Add baseline evaluation script
+# 2026-02-10: Add baseline evaluation script
