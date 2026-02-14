@@ -12,3 +12,4 @@
 # 2026-02-04: Add progress bar to training loop
 # 2026-02-11: Minor performance improvements
 # 2026-02-13: Add early stopping to trainer
+# 2026-02-14: Add early stopping to trainer
