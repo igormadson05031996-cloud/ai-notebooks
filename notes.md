@@ -15,3 +15,4 @@
 # 2026-02-14: Add early stopping to trainer
 # 2026-02-15: Fix edge case in data preprocessing
 # 2026-02-19: Minor performance improvements
+# 2026-02-19: Improve error handling in data loader
