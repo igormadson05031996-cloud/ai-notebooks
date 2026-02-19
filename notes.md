@@ -16,3 +16,4 @@
 # 2026-02-15: Fix edge case in data preprocessing
 # 2026-02-19: Minor performance improvements
 # 2026-02-19: Improve error handling in data loader
+# 2026-02-19: Add type hints to core functions
