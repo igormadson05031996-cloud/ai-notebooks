@@ -19,3 +19,4 @@
 # 2026-02-14: Extract config into dataclass
 # 2026-02-17: Reduce memory usage in forward pass
 # 2026-02-21: Add docstrings to utility functions
+# 2026-02-22: Log validation metrics per epoch
