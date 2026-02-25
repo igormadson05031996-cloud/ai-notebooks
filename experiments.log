@@ -14,3 +14,4 @@
 # 2026-02-08: Log validation metrics per epoch
 # 2026-02-13: Bump numpy to latest stable
 # 2026-02-21: Add baseline evaluation script
+# 2026-02-25: Refactor training loop for clarity
