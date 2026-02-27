@@ -17,3 +17,4 @@
 # 2026-02-25: Refactor training loop for clarity
 # 2026-02-25: Minor performance improvements
 # 2026-02-27: Add baseline evaluation script
+# 2026-02-27: Add learning rate scheduler
