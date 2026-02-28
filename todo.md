@@ -13,3 +13,4 @@
 # 2026-02-10: Add baseline evaluation script
 # 2026-02-10: Fix gradient accumulation bug
 # 2026-02-16: Handle empty batch edge case
+# 2026-02-28: Extract config into dataclass
