@@ -19,3 +19,4 @@
 # 2026-02-19: Add type hints to core functions
 # 2026-02-23: Cache tokenised dataset to disk
 # 2026-02-27: Fix checkpoint save path
+# 2026-02-28: Vectorise inner loop for speed
