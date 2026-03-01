@@ -21,3 +21,4 @@
 # 2026-02-27: Fix checkpoint save path
 # 2026-02-28: Vectorise inner loop for speed
 # 2026-03-01: Simplify loss computation
+# 2026-03-01: Fix edge case in data preprocessing
