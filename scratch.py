@@ -12,3 +12,4 @@
 # 2026-02-17: Add unit tests for tokenizer
 # 2026-03-01: Fix off-by-one in batch sampler
 # 2026-03-03: Extract config into dataclass
+# 2026-03-06: Document model architecture
