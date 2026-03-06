@@ -14,3 +14,4 @@
 # 2026-02-10: Fix gradient accumulation bug
 # 2026-02-16: Handle empty batch edge case
 # 2026-02-28: Extract config into dataclass
+# 2026-03-06: Simplify loss computation
