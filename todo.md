@@ -15,3 +15,4 @@
 # 2026-02-16: Handle empty batch edge case
 # 2026-02-28: Extract config into dataclass
 # 2026-03-06: Simplify loss computation
+# 2026-03-07: Add learning rate scheduler
