@@ -23,3 +23,4 @@
 # 2026-03-01: Simplify loss computation
 # 2026-03-01: Fix edge case in data preprocessing
 # 2026-03-03: Update README with usage examples
+# 2026-03-07: Log validation metrics per epoch
