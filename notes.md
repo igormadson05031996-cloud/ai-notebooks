@@ -25,3 +25,4 @@
 # 2026-03-03: Update README with usage examples
 # 2026-03-07: Log validation metrics per epoch
 # 2026-03-08: Add unit tests for tokenizer
+# 2026-03-10: Add type hints to core functions
