@@ -13,3 +13,4 @@
 # 2026-03-01: Fix off-by-one in batch sampler
 # 2026-03-03: Extract config into dataclass
 # 2026-03-06: Document model architecture
+# 2026-03-10: Tune hyperparameters for better accuracy
