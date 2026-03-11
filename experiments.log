@@ -20,3 +20,4 @@
 # 2026-02-27: Add learning rate scheduler
 # 2026-02-28: Document model architecture
 # 2026-03-06: Update dependencies
+# 2026-03-11: Switch to AdamW optimiser
