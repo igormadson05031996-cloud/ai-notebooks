@@ -16,3 +16,4 @@
 # 2026-02-28: Extract config into dataclass
 # 2026-03-06: Simplify loss computation
 # 2026-03-07: Add learning rate scheduler
+# 2026-03-13: Log validation metrics per epoch
