@@ -28,3 +28,4 @@
 # 2026-03-10: Add type hints to core functions
 # 2026-03-13: Add type hints to core functions
 # 2026-03-13: Simplify loss computation
+# 2026-03-15: Bump numpy to latest stable
