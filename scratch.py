@@ -14,3 +14,4 @@
 # 2026-03-03: Extract config into dataclass
 # 2026-03-06: Document model architecture
 # 2026-03-10: Tune hyperparameters for better accuracy
+# 2026-03-17: Fix seed for reproducibility
