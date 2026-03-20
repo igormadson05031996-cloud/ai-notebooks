@@ -30,3 +30,4 @@
 # 2026-03-13: Simplify loss computation
 # 2026-03-15: Bump numpy to latest stable
 # 2026-03-18: Add learning rate scheduler
+# 2026-03-20: Fix seed for reproducibility
