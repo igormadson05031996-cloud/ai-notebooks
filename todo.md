@@ -19,3 +19,4 @@
 # 2026-03-13: Log validation metrics per epoch
 # 2026-03-19: Add learning rate scheduler
 # 2026-03-21: Vectorise inner loop for speed
+# 2026-03-21: Bump numpy to latest stable
