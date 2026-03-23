@@ -24,3 +24,4 @@
 # 2026-03-17: Cache tokenised dataset to disk
 # 2026-03-18: Add baseline evaluation script
 # 2026-03-18: Fix checkpoint save path
+# 2026-03-23: Add learning rate scheduler
